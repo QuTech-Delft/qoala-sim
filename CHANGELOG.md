@@ -1,7 +1,7 @@
 CHANGELOG
 =========
 
-2026-11-26 (2.2.0)
+2026-12-10 (2.2.0)
 -------------------
 
 Attribution is given per entry as *(author, PR)*. Contributors in this
